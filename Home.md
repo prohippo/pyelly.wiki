@@ -1,0 +1,1 @@
+(150126) I am now building a new application to generate shallow XML from English text. This has uncovered many problems not picked up in previous PyElly unit or integration testing. If the problems can be quickly solved, then I will make the code available in a quick v.1.0.* release.
