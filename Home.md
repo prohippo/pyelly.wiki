@@ -7,3 +7,5 @@
 (150321) v1.1 has been released with four new modules. v1.2 will focus on the handling of biochemical nomenclature, but this will be coming about slowly. The current plan is to expand the "indexing", "chinese", "marking", and "name" applications for integration testing.
 
 (150403) v1.2 replaces Berkeley Database with SQLite to keep PyElly under a BSD license. It is no longer necessary to download anything extra to support PyElly external vocabulary tables.
+
+(150415) v1.2.1 incorporates changes required to make PyElly MARKING application handle a greater variety of text data. This will the same approach taken for v1.2.2. A v1.2.3 release is likely. This is because of the importance of making MARKING credible.
