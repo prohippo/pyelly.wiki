@@ -1,3 +1,5 @@
+For documentation of PyElly software, see the PyEllyManual.pdf file on Github.
+
 (150126) I am now building a new "marking" application to generate shallow XML from English text. This has uncovered many problems not picked up in previous PyElly unit or integration testing. If the problems can be quickly solved, then I will make the code available in a quick v.1.0.* release.
 
 (150207) The "marking" application still needs extensive work, but has been helpful in debugging PyElly. We are now up to v1.0.6 and and may go further before getting to v1.1.
@@ -9,3 +11,5 @@
 (150403) v1.2 replaces Berkeley Database with SQLite to keep PyElly under a BSD license. It is no longer necessary to download anything extra to support PyElly external vocabulary tables.
 
 (150415) v1.2.1 incorporates changes required to make PyElly MARKING application handle a greater variety of text data. This will the same approach taken for v1.2.2. A v1.2.3 release is likely. This is because of the importance of making MARKING credible.
+
+(150501) v1.2.2 makes further changes to support continued expansion of the MARKING application. This will be tested with more text samples from the Web and possibly require PyElly software changes for a new v1.2.3 release.
