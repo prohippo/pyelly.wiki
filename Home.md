@@ -12,4 +12,4 @@ For documentation of PyElly software, see the PyEllyManual.pdf file on Github.
 
 (150415) v1.2.1 incorporates changes required to make PyElly MARKING application handle a greater variety of text data. This will the same approach taken for v1.2.2. A v1.2.3 release is likely. This is because of the importance of making MARKING credible.
 
-(150501) v1.2.2 makes further changes to support continued expansion of the MARKING application. This will be tested with more text samples from the Web and possibly require PyElly software changes for a new v1.2.3 release.
+(150508) Continued expansion of the MARKING application with more text samples from the Web, and making  PyElly software changes as needed to handle them. This has been done for v1.2.2 through v1.2.3 and will be done for v1.2.4,
