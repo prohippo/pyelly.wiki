@@ -15,3 +15,5 @@ For documentation of PyElly software, see the PyEllyManual.pdf file on Github.
 (150515) Continued expansion of the MARKING application with more text samples from the Web, and making  PyElly software changes as needed to handle them properly. This has been done for releases v1.2.2 through v1.2.4 and is expected for v1.2.5 and higher. My goal is a doubling of MARKING text samples.
 
 (150525) Publishes PyElly bug fixes and other changes prompted by PyElly processing more test samples of text data from the Web. Release v1.2.6 is coming shortly.
+
+(150629) MARKING can now handle the kinds of sentences found in "Alice in Wonderland" and Ted Cruz's official U.S. Senate bio. There may be another v1.2.* release before v1.3 comes out.
