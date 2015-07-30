@@ -17,3 +17,5 @@ For documentation of PyElly software, see the PyEllyManual.pdf file on Github.
 (150525) Publishes PyElly bug fixes and other changes prompted by PyElly processing more test samples of text data from the Web. Release v1.2.6 is coming shortly.
 
 (150629) MARKING can now handle the kinds of sentences found in "Alice in Wonderland" and Ted Cruz's official U.S. Senate bio. There may be another v1.2.* release before v1.3 comes out.
+
+(150630) Still far from being able to process the 100+ sample sentences selected at the beginning of the year to test the MARKING application. Will continue chipping away at them.
